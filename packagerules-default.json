@@ -190,7 +190,14 @@
     },
     {
       "description": "Update types with no release timestamp. Without this they stay pending forever. Mirrors security:minimumReleaseAgeNpm.",
-      "matchUpdateTypes": ["lockFileMaintenance", "replacement", "pin", "bump", "lockfileUpdate", "rollback"],
+      "matchUpdateTypes": [
+        "lockFileMaintenance",
+        "replacement",
+        "pin",
+        "bump",
+        "lockfileUpdate",
+        "rollback"
+      ],
       "minimumReleaseAge": null
     }
   ]

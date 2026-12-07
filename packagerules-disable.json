@@ -22,7 +22,13 @@
     },
     {
       "description": "HashiCorp updates paused as a supply-chain hardening measure. Remove this rule to resume.",
-      "matchPackageNames": ["/(^|\\/)hashicorp\\//", "terraform", "packer", "vault", "consul"],
+      "matchPackageNames": [
+        "/(^|\\/)hashicorp\\//",
+        "terraform",
+        "packer",
+        "vault",
+        "consul"
+      ],
       "enabled": false
     }
   ]
