@@ -42,14 +42,14 @@
       "description": "NPM devDependencies with a delay",
       "matchManagers": ["npm"],
       "matchDepTypes": ["devDependencies"],
-      "minimumReleaseAge": "5 days",
+      "minimumReleaseAge": "7 days",
       "schedule": ["after 10pm on monday", "before 3am on monday"],
       "automerge": true
     },
     {
       "description": "NPM datasources with a delay",
       "matchDatasources": ["npm"],
-      "minimumReleaseAge": "5 days",
+      "minimumReleaseAge": "7 days",
       "automerge": true
     },
     {
@@ -182,6 +182,16 @@
       "groupName": "nuke",
       "commitMessageAction": "💣 {{updateType}}",
       "automerge": true
+    },
+    {
+      "description": "Azure Pipelines templates and tasks update quickly and their datasources carry no release timestamp.",
+      "matchManagers": ["azure-pipelines"],
+      "minimumReleaseAge": null
+    },
+    {
+      "description": "Update types with no release timestamp. Without this they stay pending forever. Mirrors security:minimumReleaseAgeNpm.",
+      "matchUpdateTypes": ["lockFileMaintenance", "replacement", "pin", "bump", "lockfileUpdate", "rollback"],
+      "minimumReleaseAge": null
     }
   ]
 }
