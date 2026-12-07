@@ -23,7 +23,7 @@
     {
       "description": "HashiCorp updates paused as a supply-chain hardening measure. Remove this rule to resume.",
       "matchPackageNames": [
-        "/(^|\\/)hashicorp\\//",
+        "/(^|[\\/@])hashicorp\\//",
         "terraform",
         "packer",
         "vault",
